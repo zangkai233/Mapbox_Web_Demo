@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>Toronto AI Trip Planner</title>
+
+    <link
+        href="https://api.mapbox.com/mapbox-gl-js/v3.28.1/mapbox-gl.css"
+        rel="stylesheet"
+    >
+
+    <link
+        rel="stylesheet"
+        href="/static/style.css"
+    >
+
+</head>
+
+
+<body>
+
+<div class="app">
+
+    <!-- =================================================
+         MAP
+    ================================================== -->
+
+    <div
+        id="map"
+        class="map"
+    ></div>
+
+
+    <!-- =================================================
+         PANEL
+    ================================================== -->
+
+    <aside class="panel">
+
+        <div class="brand">
+            EASYCHINA LAB
+        </div>
+
+
+        <h1>
+            Toronto AI Trip
+        </h1>
+
+
+        <p class="subtitle">
+            Tell AI what kind of day you want.
+        </p>
+
+
+        <textarea
+            id="promptInput"
+            placeholder="Example: I like architecture, museums, local food and photography."
+        >I am visiting Toronto for the first time. I like architecture, museums, local food and iconic city views. Plan a relaxed one-day trip.</textarea>
+
+
+        <button id="planButton">
+            Generate AI Route
+        </button>
+
+
+        <div
+            id="status"
+            class="status"
+        >
+            Ready
+        </div>
+
+
+        <div
+            id="summary"
+            class="summary"
+        ></div>
+
+
+        <div
+            id="routeStats"
+            class="route-stats"
+        ></div>
+
+
+        <div
+            id="stops"
+            class="stops"
+        ></div>
+
+    </aside>
+
+</div>
+
+
+<script src="https://api.mapbox.com/mapbox-gl-js/v3.28.1/mapbox-gl.js"></script>
+
+<script src="/static/script.js"></script>
+
+</body>
+
+</html>
